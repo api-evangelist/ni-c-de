@@ -1,4 +1,4 @@
-# Audiobookshelf
+# Audiobookshelf MCP
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,138 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Audiobookshelf is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ni-c.de/
+audiobookshelf-mcp is an open-source (MIT) Model Context Protocol server for Audiobookshelf, the self-hosted audiobook and podcast server, published by independent developer Willi Thiel (GitHub: ni-c, ni-c.de) under the MCP registry name io.github.ni-c/audiobookshelf-mcp. Distributed as the npm package audiobookshelf-mcp and run locally over stdio against your own Audiobookshelf instance using an Audiobookshelf API key, it lets AI assistants browse libraries, items, series, authors, chapters and podcast episodes, answer questions about what you own and have listened to, and keep listening progress, bookmarks, collections and playlists in sync, with write tools that can be switched off. It is a third-party tool and is not the official Audiobookshelf project.
+
+**Areas:** Company · MCP · Model Context Protocol · Audiobooks · Podcasts · Self-Hosted · Open Source · Media Libraries
+
+## Audiobookshelf MCP on APIs.io
+
+Everything profiled for Audiobookshelf MCP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ni-c-de/](https://apis.io/providers/ni-c-de/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Audiobookshelf MCP Server](https://apis.io/apis/ni-c-de/audiobookshelf-mcp/) — Local stdio Model Context Protocol server (npm audiobookshelf-mcp, OCI ghcr.io/ni-c/audiobookshelf-mcp, registry name io.github.ni-c/audiobookshelf-mcp)…
+- [Audiobookshelf MCP API](https://apis.io/apis/ni-c-de/ni-c-de-api/) — Audiobookshelf MCP API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [PatchApiCollectionsIdRequest](https://apis.io/schemas/ni-c-de/ni-c-de-patch-api-collections-id-request/)
+- [PatchApiCollectionsIdResponse](https://apis.io/schemas/ni-c-de/ni-c-de-patch-api-collections-id-response/)
+- [PatchApiPlaylistsIdRequest](https://apis.io/schemas/ni-c-de/ni-c-de-patch-api-playlists-id-request/)
+- [PatchApiPlaylistsIdResponse](https://apis.io/schemas/ni-c-de/ni-c-de-patch-api-playlists-id-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ni C De Context](https://apis.io/jsonld/ni-c-de/ni-c-de-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Audiobookshelf MCP API Rules](https://apis.io/rules/ni-c-de/ni-c-de-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Audiobookshelf MCP Authentication](https://apis.io/security/ni-c-de/ni-c-de-authentication/)
+- [Audiobookshelf MCP Domain Security](https://apis.io/security/ni-c-de/ni-c-de-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Audiobookshelf MCP Plans Pricing](https://apis.io/plans/ni-c-de/ni-c-de-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Audiobookshelf MCP Rate Limits](https://apis.io/rate-limits/ni-c-de/ni-c-de-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://audiobookshelf-mcp.ni-c.de/)
+- [Documentation](https://audiobookshelf-mcp.ni-c.de/guide/)
+- [Getting started](https://audiobookshelf-mcp.ni-c.de/guide/getting-started)
+- [API reference](https://audiobookshelf-mcp.ni-c.de/reference/tools)
+- [Support](https://github.com/ni-c/audiobookshelf-mcp/issues)
+- [Changelog](https://audiobookshelf-mcp.ni-c.de/reference/changelog)
+- [Security](https://audiobookshelf-mcp.ni-c.de/guide/security)
+- [GitHub](https://github.com/ni-c)
+
+## API Evangelist rating
+
+**Kin Score 38.5** — thin · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 49.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 39.5 |
+| Access clarity | 0.0 |
+
+**Agent readiness 19.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 11.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ni-c-de/](https://apis.io/providers/ni-c-de/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Audiobookshelf MCP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ni-c-de/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
